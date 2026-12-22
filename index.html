@@ -1,0 +1,124 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Padaria Artezanale · Juiz de Fora</title>
+<meta name="description" content="Padaria Artezanale no Centro de Juiz de Fora: pães, doces, salgados e prato feito. Peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Paytone+One&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--massa:#2a1a0e;--sol:#f2b200;--sol2:#ffd24a;--forno:#b9431a;--mad:#7a4220;--creme:#fbf1dc;--p:clamp(20px,5vw,64px)}
+*{box-sizing:border-box;margin:0}
+img{display:block;max-width:100%;height:auto}
+html,body{overflow-x:clip}
+body{font-family:Manrope,sans-serif;background:var(--creme);color:var(--massa);line-height:1.5;padding-bottom:0}
+h1,h2,h3{font-family:'Paytone One',sans-serif;font-weight:400;line-height:1.02}
+.btn{display:inline-block;padding:15px 24px;font-weight:800;text-decoration:none;background:var(--forno);color:#fff;border:3px solid var(--massa);box-shadow:5px 5px 0 var(--massa);font-size:16px}
+.btn.sol{background:var(--sol);color:var(--massa)}
+section{padding:64px var(--p)}
+.eyebrow{font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:13px;margin-bottom:12px}
+nav{position:absolute;z-index:5;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:16px var(--p);color:#fff}
+nav b{font-family:'Paytone One';font-weight:400;font-size:18px}
+nav a{color:var(--massa);background:var(--sol);padding:9px 14px;font-weight:800;font-size:14px;text-decoration:none;border:2px solid var(--massa)}
+.top{background:var(--massa);color:var(--creme);padding:0;display:grid;grid-template-columns:minmax(0,1fr);overflow:hidden}
+.top .im{aspect-ratio:4/3.2}
+.top .im img{width:100%;height:100%;object-fit:cover}
+.top .tx{padding:36px var(--p) 56px;position:relative}
+.top h1{font-size:clamp(40px,11.5vw,84px);color:var(--sol)}
+.top p{margin:18px 0 26px;max-width:46ch;font-size:18px}
+.top .bt{display:flex;gap:14px;flex-wrap:wrap}
+.faixa{background:var(--sol);border-block:4px solid var(--massa);padding:18px var(--p);display:flex;gap:10px 28px;flex-wrap:wrap;justify-content:center;font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:14px;text-align:center}
+.faixa span b{font-family:'Paytone One';font-weight:400;font-size:22px;letter-spacing:0}
+.vit h2,.casa h2,.gal h2,.deps h2,.ped h2,.duv h2,.hor h2{font-size:clamp(34px,8.5vw,60px);margin-bottom:28px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:26px}
+.card{background:#fff;border:3px solid var(--massa);box-shadow:7px 7px 0 var(--mad);display:flex;flex-direction:column;min-width:0}
+.card .ph{aspect-ratio:4/3;overflow:hidden;border-bottom:3px solid var(--massa)}
+.card .ph img{width:100%;height:100%;object-fit:cover}
+.card .tx{padding:20px 20px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:26px}
+.card p{flex:1}
+.card .pedir{align-self:flex-start;background:var(--sol);color:var(--massa);padding:12px 18px;border:3px solid var(--massa);font-weight:800;text-decoration:none;box-shadow:4px 4px 0 var(--massa)}
+.casa{background:var(--mad);color:var(--creme)}
+.casa .pic img{width:100%;aspect-ratio:4/3;object-fit:cover;border:4px solid var(--sol)}
+.casa p{font-size:20px;margin-top:24px;max-width:36ch}
+.casa .rua{margin-top:18px;font-weight:800;color:var(--sol2);font-size:16px}
+.frase{background:var(--forno);color:#fff;text-align:left}
+.frase p{font-family:'Paytone One';font-size:clamp(30px,8vw,56px);line-height:1.1;max-width:20ch}
+.gal{background:var(--creme)}
+.gg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.g{aspect-ratio:1;overflow:hidden;border:3px solid var(--massa)}
+.g img{width:100%;height:100%;object-fit:cover}
+.deps{background:var(--massa);color:var(--creme)}
+.deps h2{color:var(--sol)}
+.dep{border:3px solid var(--sol);padding:22px;margin-bottom:18px}
+.dep blockquote{font-size:18px}
+.dep figcaption{margin-top:12px;color:var(--sol2);font-weight:800;font-size:14px}
+.ped{background:var(--sol)}
+.ped form{background:var(--creme);border:4px solid var(--massa);box-shadow:8px 8px 0 var(--massa);padding:24px}
+.ped fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:18px}
+.ped legend{font-family:'Paytone One';font-size:24px;margin-bottom:12px}
+.ped label:has(input[type=checkbox]){background:#fff;border:3px solid var(--massa);padding:12px 14px;font-weight:600}
+.ped label:has(input[type=checkbox]:checked){background:var(--massa);color:var(--sol2)}
+.ped label:has(:focus-visible){outline:3px solid var(--forno);outline-offset:2px}
+.ped [data-msg]{margin:16px 0;padding:14px;background:#fff;border:2px dashed var(--mad);font-size:15px}
+.ped input[type=text]{width:100%;margin-top:6px;border:3px solid var(--massa);padding:12px;font:inherit;background:#fff}
+.ped .btn{width:100%;text-align:center;margin-top:6px}
+.duv details{border-bottom:3px solid var(--massa);padding:4px 0}
+.duv summary{font-weight:800;font-size:18px;padding:16px 0}
+.duv details p{padding-bottom:16px;max-width:60ch}
+.hor{background:var(--mad);color:var(--creme)}
+.hor ul{list-style:none;padding:0;border:3px solid var(--sol);margin-bottom:24px}
+.hor li{display:flex;justify-content:space-between;gap:12px;padding:16px 18px;border-bottom:2px solid rgba(255,210,74,.4);flex-wrap:wrap}
+.hor li:last-child{border:0}
+.hor li b{color:var(--sol2)}
+.hor p{margin-bottom:8px;font-size:18px}
+.hor .btn{margin-top:16px}
+footer{background:var(--massa);color:var(--creme);padding:36px var(--p) 130px;font-size:14px}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:20;text-align:center;transform:translateY(170%);transition:transform .35s}
+.fixo.on{transform:none}
+@media(min-width:900px){
+ section{padding:96px var(--p)}
+ .top{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);min-height:100vh;align-items:stretch}
+ .top .im{order:2;aspect-ratio:auto;height:100%}
+ .top .tx{order:1;display:flex;flex-direction:column;justify-content:center;padding-top:110px}
+ .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .casa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+ .gg{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .deps .dd{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.dep{margin:0}
+ .fixo{display:none}
+ footer{padding-bottom:36px}
+}
+</style></head><body>
+<nav><b>Padaria Artezanale</b><a data-btn data-botao-topo href="https://wa.me/5532999952918?text=Oi%2C%20Padaria%20Artezanale%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir</a></nav>
+<header class="top"><div class="im"><img src="img/paes.jpg" alt="Cesta de pães franceses sobre o balcão de madeira" fetchpriority="high"></div>
+<div class="tx"><div class="eyebrow" data-abre="0" style="color:var(--sol2)">Centro · Juiz de Fora</div>
+<h1 data-abre="1">Pão, doce e prato feito no Centro.</h1>
+<p data-abre="2">Padaria Artezanale: pães, doces, salgados e prato feito, na R. Batista de Oliveira, 488. Escolha o que quer e peça pelo WhatsApp.</p>
+<div class="bt" data-cta-topo data-abre="3"><a data-btn class="btn sol" href="https://wa.me/5532999952918?text=Oi%2C%20Padaria%20Artezanale%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="btn" href="#vitrine">Ver a vitrine</a></div></div></header>
+<div class="faixa"><span><b>4,9</b> no Google</span><span><b>331</b> avaliações</span><span>Seg a sáb · 06:30 às 20:00</span></div>
+<section class="vit" id="vitrine"><div class="eyebrow" style="color:var(--forno)">A vitrine</div><h2>O que tem no balcão</h2><div class="grid"><article class="card" data-entra="sobe"><div class="ph"><img src="img/pudim.jpg" alt="Pudim" loading="lazy"></div><div class="tx"><h3>Pudim</h3><p>Pudim inteiro, com calda de caramelo por cima.</p><a data-btn class="pedir" target="_blank" rel="noopener" href="https://wa.me/5532999952918?text=Oi%2C%20Padaria%20Artezanale%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Pudim.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F">Pedir este</a></div></article>
+<article class="card" data-entra="sobe"><div class="ph"><img src="img/paes.jpg" alt="Pães franceses" loading="lazy"></div><div class="tx"><h3>Pães franceses</h3><p>Pãozinho francês de casca dourada.</p><a data-btn class="pedir" target="_blank" rel="noopener" href="https://wa.me/5532999952918?text=Oi%2C%20Padaria%20Artezanale%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20P%C3%A3es%20franceses.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F">Pedir este</a></div></article>
+<article class="card" data-entra="sobe"><div class="ph"><img src="img/folhado.jpg" alt="Folhado recheado" loading="lazy"></div><div class="tx"><h3>Folhado recheado</h3><p>Folhado crocante, aberto no meio com recheio de presunto e queijo.</p><a data-btn class="pedir" target="_blank" rel="noopener" href="https://wa.me/5532999952918?text=Oi%2C%20Padaria%20Artezanale%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Folhado%20recheado.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F">Pedir este</a></div></article>
+<article class="card" data-entra="sobe"><div class="ph"><img src="img/misto.jpg" alt="Torrada" loading="lazy"></div><div class="tx"><h3>Torrada</h3><p>Pão dourado na chapa, bem quentinho.</p><a data-btn class="pedir" target="_blank" rel="noopener" href="https://wa.me/5532999952918?text=Oi%2C%20Padaria%20Artezanale%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Torrada.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F">Pedir este</a></div></article>
+<article class="card" data-entra="sobe"><div class="ph"><img src="img/pf.jpg" alt="Prato feito" loading="lazy"></div><div class="tx"><h3>Prato feito</h3><p>Arroz, feijão com carne, farofa, couve e laranja.</p><a data-btn class="pedir" target="_blank" rel="noopener" href="https://wa.me/5532999952918?text=Oi%2C%20Padaria%20Artezanale%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Prato%20feito.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F">Pedir este</a></div></article>
+<article class="card" data-entra="sobe"><div class="ph"><img src="img/vit.jpg" alt="Vitrine de doces e salgados" loading="lazy"></div><div class="tx"><h3>Vitrine de doces e salgados</h3><p>Doces e salgados variados no balcão, como citam os clientes.</p><a data-btn class="pedir" target="_blank" rel="noopener" href="https://wa.me/5532999952918?text=Oi%2C%20Padaria%20Artezanale%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Vitrine%20de%20doces%20e%20salgados.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F">Pedir este</a></div></article>
+</div></section>
+<section class="casa"><div data-entra="foto"><div class="pic"><img src="img/loja.jpg" alt="Balcão de vidro com doces e salgados, cardápio na parede amarela" loading="lazy"></div></div><div><div class="eyebrow" style="color:var(--sol2)">A casa</div><h2 style="color:var(--sol)">Parede amarela, balcão de vidro.</h2><p>Padaria no Centro de Juiz de Fora, com vitrine de doces e salgados e cardápio na parede.</p><p class="rua">R. Batista de Oliveira, 488 · Centro</p></div></section>
+<section class="frase"><p data-palavras>Variedade de produtos fresquinhos com bons preços.</p><p style="font-family:Manrope;font-size:15px;margin-top:18px;font-weight:800">Maristela O., no Google</p></section>
+<section class="gal"><div class="eyebrow" style="color:var(--forno)">Mais de perto</div><h2>Olha só a mesa</h2><div class="gg"><div class="g g0"><img src="img/pudimreal.jpg" alt="Pudim" loading="lazy"></div><div class="g g1"><img src="img/lousa.jpg" alt="Cardápio na parede da padaria" loading="lazy"></div><div class="g g2"><img src="img/frances.jpg" alt="Pães franceses" loading="lazy"></div><div class="g g3"><img src="img/balcao.jpg" alt="Balcão de vidro" loading="lazy"></div><div class="g g4"><img src="img/torrada.jpg" alt="Torrada" loading="lazy"></div><div class="g g5"><img src="img/folhadoreal.jpg" alt="Folhado" loading="lazy"></div></div></section>
+<section class="deps"><div class="eyebrow" style="color:var(--sol2)">Nota 4,9 no Google</div><h2>Quem deu 5 estrelas</h2><div class="dd"><figure class="dep"><blockquote>Ótimo atendimento, variedade de produtos fresquinhos com bons preços.</blockquote><figcaption>Maristela O. · 5 estrelas no Google</figcaption></figure><figure class="dep"><blockquote>Realizei o pedido pelo Ifood, possui várias opções. Escolhi o macarrão com almôndegas. Estava bastante saboroso. Chegou super rápido.</blockquote><figcaption>Katsuhina · 5 estrelas no Google</figcaption></figure><figure class="dep"><blockquote>Lugar agradavel. Servico excepcional. Atendente simpatica. Precos muito bons. Opcoes de doces e salgados bem variadas. Cafe com leite muito bom (ate repeti). Pao com goiabada e queijo delicioso. Bolinho de amendoin, com cereja no topo, super nutritivo e gostoso. O bolinho sozinho seria o suficiente para o cafe da manha.</blockquote><figcaption>Diego H. · 5 estrelas no Google</figcaption></figure><figure class="dep"><blockquote>Tudo muito bom, atendimento rápido, atendentes simpáticas.</blockquote><figcaption>Rahckl R. · 5 estrelas no Google</figcaption></figure></div></section>
+<section class="ped" id="pedido"><div class="eyebrow">Monte o pedido</div><h2>Diga o que quer, a gente responde.</h2>
+<form data-pedido="5532999952918" data-oi="Oi, Padaria Artezanale! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>O que vai hoje?</legend>
+<label><input type="checkbox" value="pudim" checked>Pudim</label><label><input type="checkbox" value="pães franceses">Pães franceses</label><label><input type="checkbox" value="folhado recheado">Folhado recheado</label><label><input type="checkbox" value="torrada">Torrada</label><label><input type="checkbox" value="prato feito">Prato feito</label><label><input type="checkbox" value="doces e salgados da vitrine">Doces e salgados da vitrine</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, quantas pessoas">
+<p data-msg aria-live="polite">Oi, Padaria Artezanale! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="btn" href="https://wa.me/5532999952918" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></section>
+<section class="duv"><div class="eyebrow" style="color:var(--forno)">Dúvidas</div><h2>Antes de pedir</h2>
+<details><summary>Como faço o pedido?</summary><p>Monte o pedido aqui no site e envie pelo WhatsApp. A mensagem já vai pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa do WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>De segunda a sábado, das 06:30 às 20:00. Domingo fechado.</p></details>
+<details><summary>Onde fica?</summary><p>R. Batista de Oliveira, 488, Centro, Juiz de Fora. CEP 36039-040.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details></section>
+<section class="hor"><div class="eyebrow" style="color:var(--sol2)">Horário e endereço</div><h2 style="color:var(--sol)">Venha tomar um café.</h2><ul><li><span>Segunda a sábado</span><b>06:30 às 20:00</b></li><li><span>Domingo</span><b>Fechado</b></li></ul><p>R. Batista de Oliveira, 488 · Centro<br>Juiz de Fora · MG</p><a data-btn class="btn sol" href="https://maps.google.com/?cid=16441961739812200230" target="_blank" rel="noopener">Ver no mapa</a></section>
+<footer>Padaria Artezanale · R. Batista de Oliveira, 488, Centro, Juiz de Fora. Seg a sáb, 06:30 às 20:00.</footer>
+<a data-btn class="btn sol fixo" href="https://wa.me/5532999952918?text=Oi%2C%20Padaria%20Artezanale%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',()=>{document.querySelector('.fixo').classList.toggle('on',scrollY>700)},{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
